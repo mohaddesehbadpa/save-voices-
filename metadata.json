@@ -1,0 +1,10 @@
+{
+  "name": "save voices",
+  "description": "An anonymous, trauma-informed reporting and support platform connecting people in Pakistan with domestic violence and child protection organizations.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
